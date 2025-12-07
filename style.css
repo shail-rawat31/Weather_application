@@ -1,0 +1,105 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(160deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* WEATHER APP CARD */
+.weather-container {
+    background: #f9f9f9;
+    padding: 30px 28px;
+    border-radius: 18px;
+    width: 330px;
+    text-align: center;
+    box-shadow:
+        8px 8px 18px rgba(0, 0, 0, 0.18),
+        -8px -8px 18px rgba(255, 255, 255, 0.7);
+}
+
+/* INPUT */
+.input-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#cityInput {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px 0 0 10px;
+    border: none;
+    background: #ffffff;
+    box-shadow: inset 2px 2px 6px rgba(0,0,0,0.15);
+    font-size: 14px;
+}
+
+#cityInput:focus {
+    outline: none;
+}
+
+/* BUTTON */
+#getWeatherBtn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#getWeatherBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* WEATHER RESULT */
+.weather-result img {
+    width: 80px;
+    margin: 12px 0;
+}
+
+.weather-result h2 {
+    margin-bottom: 6px;
+    font-size: 18px;
+    color: #333;
+}
+
+.weather-result p {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+/* ERROR */
+.error {
+    color: #e53935;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 13px;
+    color: #eee;
+    background: rgba(0, 0, 0, 0.25);
+    letter-spacing: 0.4px;
+}
